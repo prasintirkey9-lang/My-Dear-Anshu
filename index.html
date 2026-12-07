@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff1f4">
+<title>Our Little Forever ♡</title>
+<style>
+:root{--rose:#e85d78;--deep:#a82e50;--ink:#512b39;--soft:#fff1f4;--paper:#fffafb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--soft);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button{font:inherit;cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:34px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#fff 0 8%,transparent 35%),linear-gradient(145deg,#fff6f7,#ffdce4)}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#e85d7822;font-size:clamp(150px,35vw,330px);pointer-events:none}
+.hero:before{top:-70px;left:-35px}.hero:after{bottom:-130px;right:-30px}
+.hero-inner{position:relative;z-index:1;max-width:650px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--deep)}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.02;margin:18px 0;color:var(--deep);font-weight:normal}
+.hero p{font-size:18px;line-height:1.7;max-width:490px;margin:0 auto 28px}
+.primary,.secondary{border:0;border-radius:999px;padding:14px 25px;background:var(--rose);color:white;box-shadow:0 9px 24px #d34d6a33}
+.secondary{background:#fff;color:var(--deep);border:1px solid #f1bdc9;box-shadow:none}
+section{padding:76px 18px;scroll-margin-top:15px}
+.section-inner{max-width:850px;margin:auto;text-align:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+h2{font-size:clamp(32px,7vw,48px);font-weight:normal;color:var(--deep);margin:12px 0}
+.sub{font-size:16px;line-height:1.7;max-width:600px;margin:0 auto 28px;color:#79515e}
+.meter-card,.letter,.timeline-card{background:var(--paper);border:1px solid #f5d4dc;border-radius:24px;padding:28px;box-shadow:0 12px 35px #9d39500d}
+.meter{height:16px;background:#f8dce3;border-radius:20px;overflow:hidden;margin:24px auto 12px;max-width:520px}
+.meter-fill{height:100%;width:0;background:linear-gradient(90deg,#f49aaa,#d94368);border-radius:20px;transition:width 1.8s ease}
+.percent{font-size:42px;color:var(--deep)}
+.proposal{background:linear-gradient(160deg,#ffe8ed,#fff7f8)}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.response{min-height:28px;margin-top:18px;color:var(--deep);font-style:italic}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px;text-align:left}
+.photo{background:white;border:1px solid #f3d5dd;border-radius:18px;padding:10px;box-shadow:0 8px 24px #9d39500b}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;background:#f9e5e9;display:block}
+.photo p{margin:10px 4px 4px;font-size:15px;color:#704554}
+.letter{max-width:680px;margin:24px auto;text-align:left;line-height:1.9;font-size:17px;white-space:pre-line}
+.timeline{display:grid;gap:14px;max-width:650px;margin:30px auto 0;text-align:left}
+.timeline-card{padding:20px 22px}
+.timeline-card b{color:var(--deep);font-size:18px}
+.timeline-card p{margin:8px 0 0;line-height:1.65}
+footer{text-align:center;padding:35px 18px 55px;color:#9b6272}
+nav{position:sticky;top:0;z-index:5;background:#fffafbeF;backdrop-filter:blur(12px);border-bottom:1px solid #f4dce2;padding:11px 8px;display:flex;justify-content:center;gap:clamp(10px,3vw,25px);flex-wrap:wrap}
+nav a{font:11px Arial,sans-serif;letter-spacing:.04em;text-decoration:none;color:#884456}
+@media(min-width:650px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:390px){nav{gap:9px}nav a{font-size:10px}.gallery{gap:9px}}
+
+.counter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.counter-unit{background:#fff1f4;border:1px solid #f5d4dc;border-radius:16px;padding:16px 8px}
+.counter-unit strong{display:block;color:#a82e50;font:clamp(25px,6vw,38px) Georgia,serif;font-weight:normal;font-variant-numeric:tabular-nums}
+.counter-unit span{display:block;margin-top:5px;color:#8b5968;font:11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+@media(min-width:650px){.counter-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="eyebrow">A little surprise, made with love</div>
+    <h1>Our Little<br>Forever ♡</h1>
+    <p>For the person who makes ordinary days feel special. I made this tiny corner of the internet just for us.</p>
+    <button class="primary" onclick="document.querySelector('#love').scrollIntoView()">Open your surprise ♡</button>
+  </div>
+</header>
+
+<nav aria-label="Page sections">
+  <a href="#love">LOVE METER</a><a href="#proposal">THE QUESTION</a><a href="#memories">MEMORIES</a><a href="#notes">LOVE NOTE</a><a href="#timeline">OUR STORY</a>
+</nav>
+
+<section id="love">
+  <div class="section-inner">
+    <div class="kicker">A measurement that makes no sense</div>
+    <h2>How much do I love you?</h2>
+    <p class="sub">The scale might run out of numbers. Let's see.</p>
+    <div class="meter-card">
+      <div class="percent" id="percent">0%</div>
+      <div class="meter"><div class="meter-fill" id="meterFill"></div></div>
+      <p id="meterText">Calculating something impossible…</p>
+    </div>
+  </div>
+</section>
+
+<section class="proposal" id="proposal">
+  <div class="section-inner">
+    <div class="kicker">One little question</div>
+    <h2>Will you stay with me forever? 💍</h2>
+    <p class="sub">Not just for the happy days. For the silly moments, the difficult days, the little arguments, and all the memories still waiting for us.</p>
+    <div class="actions">
+      <button class="primary" onclick="sayYes()">YES ❤️</button>
+      <button class="secondary" id="noButton" onclick="sayNo()">NO</button>
+    </div>
+    <div class="response" id="answer" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="section-inner">
+    <div class="kicker">Little moments, big feelings</div>
+    <h2>Our memories 📸</h2>
+    <p class="sub">Every picture has a story. Replace these sample image names with your own photos.</p>
+    <div class="gallery">
+      <div class="photo"><img src="memory1.jpg" alt="Our memory one"><p>One of my favourite moments ♡</p></div>
+      <div class="photo"><img src="memory2.jpg" alt="Our memory two"><p>A day I want to remember</p></div>
+      <div class="photo"><img src="memory3.jpg" alt="Our memory three"><p>Just us, being us</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="notes">
+  <div class="section-inner">
+    <div class="kicker">A note from my heart</div>
+    <h2>Love notes 💌</h2>
+    <div class="letter">My favourite person,
+
+I may not always find the perfect words, but I hope you never doubt how much you mean to me.
+
+Thank you for being part of my story. I don't expect every day to be perfect. I just hope we keep choosing honesty, patience, laughter, and each other.
+
+Here's to the memories we've made and all the little moments still ahead of us.
+
+Always yours,
+Your person ♡</div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="section-inner">
+    <div class="kicker">The chapters so far</div>
+    <h2>Our little story ♡</h2>
+
+    <div class="meter-card" style="margin:28px auto 34px;max-width:720px">
+      <div class="kicker">Counting every moment since</div>
+      <h2 style="font-size:clamp(25px,6vw,36px);margin:10px 0">31 March 2022 ♡</h2>
+      <p class="sub" style="margin-bottom:20px">And our story is still going…</p>
+      <div class="counter-grid">
+        <div class="counter-unit"><strong id="years">0</strong><span>Years</span></div>
+        <div class="counter-unit"><strong id="months">0</strong><span>Months</span></div>
+        <div class="counter-unit"><strong id="days">0</strong><span>Days</span></div>
+        <div class="counter-unit"><strong id="hours">0</strong><span>Hours</span></div>
+        <div class="counter-unit"><strong id="minutes">0</strong><span>Minutes</span></div>
+        <div class="counter-unit"><strong id="seconds">0</strong><span>Seconds</span></div>
+      </div>
+      <p style="margin:20px 0 0;color:#884456;line-height:1.7">
+        That's <b id="totalDays">0</b> total days ·
+        <b id="totalHours">0</b> total hours ·
+        <b id="totalMinutes">0</b> total minutes ·
+        <b id="totalSeconds">0</b> total seconds together.
+      </p>
+      <div class="response" id="runningMessage">Our time keeps counting… ♡</div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-card"><b>31 March 2022 · The beginning</b><p>The day our story began. A date that became special to me.</p></div>
+      <div class="timeline-card"><b>All the little moments</b><p>The conversations, smiles, memories, and everything that made this journey ours.</p></div>
+      <div class="timeline-card"><b>The next chapter · Still unwritten</b><p>More memories to make, more places to see, and more reasons to smile together.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>Made with love, just for you ♡</footer>
+<script>
+let noCount = 0;
+const noMessages = [
+  "Please haa bol do na 🥺",
+  "Ek baar phir soch lo, please? 💗",
+  "Mere saath aur memories banaogi? 🌷",
+  "Last request… smile karke sochna? 🥹"
+];
+function sayNo(){
+  const answer = document.getElementById('answer');
+  noCount++;
+  answer.textContent = noMessages[Math.min(noCount-1,noMessages.length-1)];
+  if(noCount >= 4){
+    document.getElementById('noButton').textContent = "Still NO";
+    answer.textContent = "No pressure. Your answer matters. ❤️";
+  }
+}
+function sayYes(){
+  document.getElementById('answer').textContent = "You just made me smile. Here's to our story. ❤️";
+  document.querySelector('#memories').scrollIntoView({behavior:'smooth'});
+}
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    document.getElementById('meterFill').style.width='100%';
+    let n=0;const out=document.getElementById('percent');
+    const timer=setInterval(()=>{n=Math.min(100,n+2);out.textContent=n+'%';if(n>=100){clearInterval(timer);document.getElementById('meterText').textContent='Error: love cannot be measured. ♡';}},35);
+  },450);
+});
+
+function updateRelationshipCounter(){
+  // Date-only start: midnight at the beginning of 31 March 2022 (local device time).
+  const start = new Date(2022, 2, 31, 0, 0, 0);
+  const now = new Date();
+  let diff = Math.max(0, now.getTime() - start.getTime());
+
+  const totalSeconds = Math.floor(diff / 1000);
+  const totalMinutes = Math.floor(diff / 60000);
+  const totalHours = Math.floor(diff / 3600000);
+  const totalDays = Math.floor(diff / 86400000);
+
+  let years = now.getFullYear() - start.getFullYear();
+  let anniversary = new Date(start);
+  anniversary.setFullYear(start.getFullYear() + years);
+  if (anniversary > now) years--;
+  anniversary = new Date(start);
+  anniversary.setFullYear(start.getFullYear() + years);
+
+  let months = 0;
+  let cursor = new Date(anniversary);
+  while (months < 11) {
+    const next = new Date(cursor);
+    next.setMonth(next.getMonth() + 1);
+    if (next > now) break;
+    cursor = next;
+    months++;
+  }
+  const remainingDays = Math.floor((now - cursor) / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const minutes = Math.floor((diff % 3600000) / 60000);
+  const seconds = Math.floor((diff % 60000) / 1000);
+
+  document.getElementById('years').textContent = years;
+  document.getElementById('months').textContent = months;
+  document.getElementById('days').textContent = remainingDays;
+  document.getElementById('hours').textContent = hours;
+  document.getElementById('minutes').textContent = minutes;
+  document.getElementById('seconds').textContent = seconds;
+  document.getElementById('totalDays').textContent = totalDays.toLocaleString();
+  document.getElementById('totalHours').textContent = totalHours.toLocaleString();
+  document.getElementById('totalMinutes').textContent = totalMinutes.toLocaleString();
+  document.getElementById('totalSeconds').textContent = totalSeconds.toLocaleString();
+}
+updateRelationshipCounter();
+setInterval(updateRelationshipCounter, 1000);
+
+</script>
+</body>
+</html>
